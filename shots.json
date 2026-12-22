@@ -1,0 +1,6 @@
+[
+  { "name": "1-arena-live-duel.jpg", "query": "?screen=arena&a=taktik-v2&b=marge&seed=453&step=40" },
+  { "name": "2-replay-seed-hash.jpg", "query": "?screen=replay&a=taktik-v2&b=marge&seed=453&step=40" },
+  { "name": "3-leaderboard.jpg", "query": "?screen=leaderboard" },
+  { "name": "4-version-comparison.jpg", "query": "?screen=compare" }
+]
